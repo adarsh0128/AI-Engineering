@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14.5"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "fastapi[standard]>=0.168.4",
+    "greenlet>=3.5.6",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "sqlalchemy[asynio]>=2.1.10",
+]
+
+[tool.fastapi]
+entry-point = "backend.main:app"

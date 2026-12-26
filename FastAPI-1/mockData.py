@@ -1,0 +1,14 @@
+Products=[
+  {
+    "id":1,
+    "title":"Phone",
+    "price":"100",
+    "qty":100,
+  },
+   {
+      "id":2,
+      "title":"Laptop",
+      "price":"1000",
+      "qty":120,
+    }
+]

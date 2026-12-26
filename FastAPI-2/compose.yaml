@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18-trixie
+    # environment:
+    #   POSTGRES_USER: jobtracker
+    #   POSTGRES_PASSWORD: adarsh123
+    #   POSTGRES_DB: jobtracker
+    env_file:
+      - ./backend/.env
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+volumes:
+  pgdata:
